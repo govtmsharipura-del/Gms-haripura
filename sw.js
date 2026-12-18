@@ -1,6 +1,6 @@
 const CACHE_NAME = 'gms-haripura-v1';
 const urlsToCache = [
-  'https://msharipura.blogspot.com/p/home.html'
+  'https://gmsharipura.in/home'
 ];
 
 self.addEventListener('install', event => {
