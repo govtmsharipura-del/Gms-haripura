@@ -2,7 +2,7 @@
   "name": "GMS Haripura School App",
   "short_name": "Gms haripura",
   "description": "Government Integrated Middle School Haripura App",
-  "start_url": "gmsharipura.in",
+  "start_url": "https://gmsharipura.in/home",
   "display": "standalone",
   "background_color": "#1e40af",
   "theme_color": "#1e40af",
